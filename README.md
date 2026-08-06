@@ -1,1 +1,2 @@
 # AI-Trader
+AI Trader
